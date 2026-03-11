@@ -8,5 +8,6 @@ class ProductManager:
     def list_products(self):
         return self.products
     
+        # This method calculates the discounted price based on a percentage.
     def calculateDiscount(self, price, discount_percent):
         return price - (price * discount_percent / 100)
